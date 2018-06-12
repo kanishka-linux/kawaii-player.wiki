@@ -1,6 +1,3 @@
-# Welcome to the kawaii-player wiki!
-
-## Index
 
 - [Features](#features)
 
