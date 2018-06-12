@@ -31,28 +31,28 @@
 
 16. Support for opening video in external players like vlc, smplayer or kodi.
 
-17. [Torrent streaming player/server](#torrent-streaming)
+17. Torrent streaming player/server
 
-18. [Media Server Capability](#media-server)
+18. Media Server Capability
 
 19. Headless Media Server mode using Xvfb
 
-20. [Youtube wrapper using qtwebengine/qtwebkit](#youtube-support)
+20. Youtube wrapper using qtwebengine/qtwebkit
 
-21. [Detached Video (Picture in Picture) Mode](#detached-video-mode)
+21. Detached Video (Picture in Picture) Mode
 
-22. [Universal Playlist Generation](#universal-playlist-generation)
+22. Universal Playlist Generation
 
-23. [Web Interface for accessing media server content](#using-web-interface)
+23. Web Interface for accessing media server content
 
-24. [Casting Support](#casting)
+24. Casting Support
 
-25. [Remote Control using web interface](#remote-control)
+25. Remote Control using web interface
 
-26. [Peer to Peer Mode](#peer-to-peer-mode)
+26. Peer to Peer Mode
 
 27. Available in three themes including dark and system theme (from v3.1 onwards).
 
-28. [Gapless Playback of Network Streams](#gapless-playback)
+28. Gapless Playback of Network Streams
 
-29. [Live Seekbar Preview](#live-seekbar-preview)
+29. Live Seekbar Preview
