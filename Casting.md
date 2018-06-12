@@ -1,7 +1,3 @@
-## Casting
-
-###### [Index](#index)
-
 #### PC To PC Casting
 
 kawaii-player can work as client as well as server at the same time. This feature was exploited in the past to create peer-to-peer mode. Now this peer-to-peer mode has been extended in v3.5.0 to include master-slave design in order to incorporate PC-To-PC casting feature. Following are some important aspects of this feature.
