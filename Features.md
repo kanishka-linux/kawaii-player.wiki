@@ -1,6 +1,3 @@
-## Features
-
-###### [Index](#index)
 
 1.  Combine Audio-Video Player and Manager.
 
