@@ -18,7 +18,7 @@
 
 - [Using Web Interface](#using-web-interface)
 
-- [Casting Support](#casting)
+- [Casting Support](https://github.com/kanishka-linux/kawaii-player/wiki/Casting)
 
 - [Remote Control](#remote-control)
 
