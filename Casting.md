@@ -1,12 +1,12 @@
 #### PC To PC Casting
 
-PC To PC casting means, ability to send (cast) videos or playlist from one computer to another computer. In this application, PC to PC casting has been implemented by following master-slave design. In this design, one PC running kawaii-player will be assigned as Master, while another PC running kawaii-player will be assigned as slave.
++ PC To PC casting means, ability to send (cast) videos or playlist from one computer to another computer. In this application, PC to PC casting has been implemented by following master-slave design. In this design, one PC running kawaii-player will be assigned as Master, while another PC running kawaii-player will be assigned as slave.
 
-Master can send audio/video/playlist and other playback commands to slave. Slave can only receive, play and execute playback commands as given by master. 
++ Master can send audio/video/playlist and other playback commands to slave. Slave can only receive, play and execute playback commands as given by master. 
 
-It is complete cross-platform solution, and one can cast videos from GNU/Linux box to Windows box or vice-versa (or any other OS on which kawaii-player can be installed)
++ It is complete cross-platform solution, and one can cast videos from GNU/Linux box to Windows box or vice-versa (or any other OS on which kawaii-player can be installed)
 
-Following are important aspects of this feature:
++ Following are important aspects of this feature:
     
     * Casting of single file or entire playlist from one computer (Master) 
     
