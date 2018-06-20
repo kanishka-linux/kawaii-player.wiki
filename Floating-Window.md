@@ -1,4 +1,4 @@
-Floating Window (aka detached video mode or picture in picture mode)
+Floating Window (a.k.a. detached video mode or picture in picture mode)
 
 ![one](https://user-images.githubusercontent.com/17716871/37611812-6fff14e8-2bc9-11e8-8410-50c2ad99aabc.png)
 
