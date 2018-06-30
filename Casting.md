@@ -50,7 +50,7 @@ Above contextmenu has 'Show More Controls' option. This option will open up web 
 
 ![Remote-Control](https://user-images.githubusercontent.com/17716871/39094637-61d22e86-4650-11e8-902c-25f09b978283.png)
     
-For more details on PC-To-PC casting feature, refer [the issue](https://github.com/kanishka-linux/kawaii-player/issues/15)
+For more details on PC-To-PC casting feature, refer [this issue](https://github.com/kanishka-linux/kawaii-player/issues/15)
 
 From v3.6 onwards, kawaii-player will contain a separate slave control box, so that users don't have to open up web interface. Control box can be found at 'Preferences->Slave'.
 
