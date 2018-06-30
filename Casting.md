@@ -1,6 +1,6 @@
 #### PC To PC Casting
 
-+ PC To PC casting means, ability to send (cast) videos or playlist from one computer to another computer. In this application, PC to PC casting has been implemented by following master-slave design. In this design, one PC running kawaii-player will be assigned as Master, while another PC running kawaii-player will be assigned as slave.
++ PC To PC casting, in the context of kawaii-player means, ability to cast (send) videos or playlist from one computer to another computer. This feature has been implemented by following master-slave design. In this design, one PC running kawaii-player will be assigned as Master, while another PC will be assigned as slave.
 
 + Master can send audio/video/playlist and other playback commands to slave. Slave can only receive, play and execute playback commands as given by master. 
 
@@ -8,7 +8,7 @@
 
 + Following are important aspects of this feature:
     
-    * Casting of single file or entire playlist from one computer (Master) 
+    * Casting single file or entire playlist from one computer (Master) 
     
       to another computer (Slave) running kawaii-player.
       
@@ -29,6 +29,8 @@
     * On master, enable master mode: Preferences->Other->PC To PC Casting->Master.
     
     * On Slave, enable slave mode: Preferences->Other->PC To PC Casting->Slave
+
+    * On Slave, enable remote control: Preferences->Media Server->Turn On Remote Control
     
     * Start media server on both.
     
@@ -39,7 +41,7 @@
       when it is prompted by the application, or they can change slave address
       
       from contextmenu itself.
-      
+
 After following above steps, on Master, users will find new contextmenu as shown below from which they can cast items to other Slave computers running kawaii-player.
 
 ![casting-menu](https://user-images.githubusercontent.com/17716871/39094384-1d5fd91e-464c-11e8-892f-38e2aa540c54.png)
@@ -51,6 +53,22 @@ Above contextmenu has 'Show More Controls' option. This option will open up web 
 For more details on PC-To-PC casting feature, refer [the issue](https://github.com/kanishka-linux/kawaii-player/issues/15)
 
 From v3.6 onwards, kawaii-player will contain a separate slave control box, so that users don't have to open up web interface. Control box can be found at 'Preferences->Slave'.
+
+* From v3.7 onwards, master can discover ip address of slave automatically.
+
+      If slave is broadcasting itself in the local network, click
+     
+      'Discover Slaves' option available in the 'PC To PC Casting' 
+
+      contextmenu. Discovered slave ip addresses will be available
+
+      in the same contextmenu.
+
+      For enabling broadcast functionality on slave,
+
+      follow Preferences->Media Server->Broadcast Server.
+
+* From v3.7 onwards, it is possible to utilize all controls available in the Extra Toolbar of Master to control the slave. Just toggle Master/Slave button available in the Extra Toolbar to Slave and start controlling advance playback activities on Slave.
 
 #### Browser to PC Casting
 
