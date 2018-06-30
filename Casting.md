@@ -70,6 +70,10 @@ From v3.6 onwards, kawaii-player will contain a separate slave control box, so t
 
 * From v3.7 onwards, it is possible to utilize all controls available in the Extra Toolbar of Master to control the slave. Just toggle Master/Slave button available in the Extra Toolbar to Slave and start controlling advance playback activities on Slave.
 
+![slave_control_tab](https://user-images.githubusercontent.com/17716871/42126715-adb82622-7ca9-11e8-978a-486dd4670bc5.png)
+
+* In above screenshot, slave control tab is shown to the left. Extra Toolbar shown to the right contains Master/Slave Toggle button at its top right corner, which allows toggling playback control between master and slave.
+
 #### Browser to PC Casting
 
 The computer running kawaii-player can be used as youtube-casting or torrent-casting device. Users can directly send youtube video/playlist links using web interface to the application with the help of text commands mentioned in the [Using Web Interface](#using-web-interface) section, which will be then played using mpv/mplayer and youtube-dl. If the computer running the application is connected to TV then user can directly view the content on TV. Same is with torrent http/magnet links. Users can preserve everything which has been played into local playlist. Users need to enable **remote-control** mode to use these features, without which everything you click might start playing in the browser if it's html5 compatible. The playing instance can be easily controlled using web-based remote.
